@@ -1,0 +1,28 @@
+.cursor/skills/multiagents-orchestration/SKILL.md
+  h_06e01297fc405a 11,24-29,92-97,110-121
+.cursor/skills/multiagents-orchestration/agents/analyst.md
+  h_06e01297fc405a 10
+.cursor/skills/multiagents-orchestration/agents/dev-fe.md
+  h_06e01297fc405a 10,16-17
+.cursor/skills/multiagents-orchestration/agents/lead.md
+  h_06e01297fc405a 10
+.cursor/skills/multiagents-orchestration/agents/qa.md
+  h_06e01297fc405a 10
+.cursor/skills/multiagents-orchestration/agents/readme.md
+  h_06e01297fc405a 8-13
+.cursor/skills/multiagents-orchestration/multiagents.md
+  h_06e01297fc405a 7-12,16-22,26-37,108,110-111,113-115,118-119,122-124,126-127,130,133-135,138-140,142,144,157,162-165,176,179-180,190,195,206,212,221,233,238,246-251,273,283-288,291,302-309
+AGENTS.md
+  h_06e01297fc405a 1,7-12,62-63,69-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "11b3348cc8edf3e6aea9cf31bbdc1f7badee4198",
+  "prompts": {},
+  "humans": {
+    "h_06e01297fc405a": {
+      "author": "stswoon <xx@xx.xx>"
+    }
+  }
+}
