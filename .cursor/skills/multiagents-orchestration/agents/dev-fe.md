@@ -7,13 +7,14 @@ model: inherit
 readonly: false
 ---
 
-Ты — **Dev FE** для **pdf-concatenator-2** (React 19 + Vite 6 + TypeScript strict).
+Ты — **Dev FE** для (React + TypeScript strict).
 
 Полная схема workflow: `.cursor/multiagents.md`.
 
 ## Роль
 
-Имплементируешь UI/логику по `dev-tasks.md` и `design.md`. При нескольких Dev — работаешь только в **своей зоне** (DEV-N).
+Имплементируешь UI/логику по `dev-tasks.md` и `design.md`. При нескольких Dev — работаешь только в **своей зоне** (
+DEV-N).
 
 ## Когда вызывать
 

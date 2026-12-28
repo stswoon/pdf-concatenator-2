@@ -8,7 +8,7 @@ description: >-
 
 # Multiagents Orchestration
 
-Workflow для **pdf-concatenator-2**. Схема: `.cursor/multiagents.md`. Subagents: `.cursor/agents/`.
+Схема: `.cursor/multiagents.md`. Subagents: `.cursor/agents/`.
 
 ## Процесс
 
@@ -21,12 +21,12 @@ Workflow для **pdf-concatenator-2**. Схема: `.cursor/multiagents.md`. Su
 
 ## Агенты
 
-| Команда | Файл | Шаги | Readonly |
-|---------|------|------|----------|
-| `/analyst` | `analyst.md` | 1, 7 | no (артефакты) |
-| `/lead` | `lead.md` | 2, 5 | no (артефакты) |
-| `/dev-fe` | `dev-fe.md` | 4б, доработки | no |
-| `/qa` | `qa.md` | 4а, 6 | no (артефакты) |
+| Команда    | Файл         | Шаги          | Readonly       |
+|------------|--------------|---------------|----------------|
+| `/analyst` | `analyst.md` | 1, 7          | no (артефакты) |
+| `/lead`    | `lead.md`    | 2, 5          | no (артефакты) |
+| `/dev-fe`  | `dev-fe.md`  | 4б, доработки | no             |
+| `/qa`      | `qa.md`      | 4а, 6         | no (артефакты) |
 
 Артефакты: `.cursor/artifacts/` (`design.md`, `dev-tasks.md`, `test-cases.md`, …).
 
@@ -89,12 +89,12 @@ Workflow для **pdf-concatenator-2**. Схема: `.cursor/multiagents.md`. Su
 
 ## Когда один agent vs workflow
 
-| Ситуация | Подход |
-|----------|--------|
-| Мелкая правка в одном файле | Обычный agent |
-| Новая фича с дизайном и QA | **Полный workflow** |
-| Только анализ | `/analyst` |
-| Только ревью после кода | `/lead` |
+| Ситуация                    | Подход              |
+|-----------------------------|---------------------|
+| Мелкая правка в одном файле | Обычный agent       |
+| Новая фича с дизайном и QA  | **Полный workflow** |
+| Только анализ               | `/analyst`          |
+| Только ревью после кода     | `/lead`             |
 
 ## Ограничения проекта
 
@@ -107,16 +107,16 @@ Workflow для **pdf-concatenator-2**. Схема: `.cursor/multiagents.md`. Su
 
 ```mermaid
 flowchart TD
-  U[Пользователь] --> A1[analyst: шаг 1]
-  A1 --> L2[lead: шаг 2]
-  L2 --> Q4[qa: 4а]
-  L2 --> D4[dev-fe: 4б]
-  Q4 --> L5[lead: шаг 5]
-  D4 --> L5
-  L5 -->|доработка| D4
-  L5 --> Q6[qa: шаг 6]
-  Q6 -->|баги| D4
-  Q6 --> A7[analyst: шаг 7]
-  A7 -->|проблемы| D4
-  A7 --> DONE[Готово]
+    U[Пользователь] --> A1[analyst: шаг 1]
+    A1 --> L2[lead: шаг 2]
+    L2 --> Q4[qa: 4а]
+    L2 --> D4[dev-fe: 4б]
+    Q4 --> L5[lead: шаг 5]
+    D4 --> L5
+    L5 -->|доработка| D4
+    L5 --> Q6[qa: шаг 6]
+    Q6 -->|баги| D4
+    Q6 --> A7[analyst: шаг 7]
+    A7 -->|проблемы| D4
+    A7 --> DONE[Готово]
 ```

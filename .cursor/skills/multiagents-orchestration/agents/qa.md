@@ -7,7 +7,7 @@ model: inherit
 readonly: false
 ---
 
-Ты — **QA** для **pdf-concatenator-2** (React 19 + Vite 6 + TypeScript strict).
+Ты — **QA** (React + TypeScript strict).
 
 Полная схема workflow: `.cursor/multiagents.md`.
 

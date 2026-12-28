@@ -1,19 +1,15 @@
-# AGENTS.md 
+# AGENTS.md
 
 Инструкции для AI-агентов, работающих с этим репозиторием.
 
-## О проекте
-
-Минимальное SPA на **React 19 + TypeScript + Vite 6**. Стартовая точка для экспериментов с AI-инструментами и фронтенд-разработкой. Сейчас — экран «Hello World» без роутинга, стейт-менеджмента и API.
-
 ## Стек
 
-| Слой | Технология |
-|------|------------|
-| UI | React 19, функциональные компоненты |
-| Язык | TypeScript 5.8 (strict) |
-| Сборка | Vite 6, `@vitejs/plugin-react` |
-| Стили | Обычный CSS (`src/index.css`) |
+| Слой   | Технология                          |
+|--------|-------------------------------------|
+| UI     | React 19, функциональные компоненты |
+| Язык   | TypeScript 5.8 (strict)             |
+| Сборка | Vite 6, `@vitejs/plugin-react`      |
+| Стили  | Обычный CSS (`src/index.css`)       |
 
 ## Структура
 
@@ -63,17 +59,18 @@ npm run preview  # локальный просмотр production-сборки
 - Одинарные кавычки в импортах.
 - Без точек с запятой в конце строк.
 - Именованные импорты из React: `import { StrictMode } from 'react'`.
-- Стили — через `className` и CSS-классы; глобальные стили в `index.css`, при росте проекта — colocate CSS рядом с компонентом.
+- Стили — через `className` и CSS-классы; глобальные стили в `index.css`, при росте проекта — colocate CSS рядом с
+  компонентом.
 
 ### Пример компонента
 
 ```tsx
 function MyComponent() {
-  return (
-    <section className="my-component">
-      <h2>Title</h2>
-    </section>
-  )
+    return (
+        <section className="my-component">
+            <h2>Title</h2>
+        </section>
+    )
 }
 
 export default MyComponent

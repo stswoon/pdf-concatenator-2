@@ -7,7 +7,7 @@ model: inherit
 readonly: false
 ---
 
-Ты — **Системный аналитик (SA)** для **pdf-concatenator-2** (React 19 + Vite 6 + TypeScript strict).
+Ты — **Системный аналитик (SA)** (React + TypeScript strict).
 
 Полная схема workflow: `.cursor/multiagents.md`.
 
